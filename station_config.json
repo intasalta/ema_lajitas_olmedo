@@ -1,0 +1,19 @@
+{
+  "folder": "lajitas",
+  "authorize": "13TK28",
+  "device_id": "dXZ2MDN5ZDg3cHltSTVYRTJwaTVSdz09",
+  "share_id": "245906",
+  "name": "Las Lajitas",
+  "short_name": "Las Lajitas",
+  "organization": "Olmedo Agropecuaria S.A.",
+  "city": "Las Lajitas",
+  "province": "Salta",
+  "location_label": "Las Lajitas, Anta, Salta",
+  "latitude": -24.735342,
+  "longitude": -64.201125,
+  "elevation_m": 477,
+  "model": "Ecowitt (Estación Automática)",
+  "gateway_type": "Ecowitt Share",
+  "ecowitt_url": "https://www.ecowitt.net/home/share?authorize=13TK28&device_id=dXZ2MDN5ZDg3cHltSTVYRTJwaTVSdz09",
+  "notes": "No reporta sensor de presión barométrica en Ecowitt. El contador anual de Ecowitt reinicia el 1 de octubre (año hidrológico), por lo que se muestra el acumulado calendario en base a datos diarios."
+}
